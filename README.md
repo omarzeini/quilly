@@ -64,7 +64,7 @@ Trendi Blog is a feature-rich blogging application where users can create, edit,
 ## Clone the repository
 
 ```bash
-git clone https://github.com/Oumarzeini/trendi-blog.git
+git clone https://github.com/omarzeini/trendi-blog.git
 
 cd quilly
 ```
@@ -237,7 +237,7 @@ This project helped reinforce knowledge of:
 
 GitHub
 
-https://github.com/Oumarzeini
+https://github.com/omarzeini
 
 ---
 
