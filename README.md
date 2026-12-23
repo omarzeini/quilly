@@ -1,8 +1,8 @@
-# Trendi Blog
+# Quilly
 
 > A modern, full-stack blogging platform built with React, Vite, and Supabase.
 
-Trendi Blog is a feature-rich blogging application where users can create, edit, discover, and interact with blog posts in a clean and responsive interface. It focuses on performance, usability, and modern web development practices while showcasing a production-ready React application.
+quilly is a feature-rich blogging application where users can create, edit, discover, and interact with blog posts in a clean and responsive interface. It focuses on performance, usability, and modern web development practices while showcasing a production-ready React application.
 
 ---
 
@@ -64,7 +64,7 @@ Trendi Blog is a feature-rich blogging application where users can create, edit,
 ## Clone the repository
 
 ```bash
-git clone https://github.com/omarzeini/trendi-blog.git
+git clone https://github.com/omarzeini/quilly.git
 
 cd quilly
 ```
