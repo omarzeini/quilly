@@ -71,7 +71,7 @@ const generateSitemap = async () => {
     .map(
       (profile) => `
   <url>
-    <loc>${SITE_URL}/app/profile/${escapeXml(profile.username)}</loc>
+    <loc>${SITE_URL}/app/profile/${escapeXml(encodeURIComponent(profile.username.trim()))}</loc>
   </url>`,
     )
     .join("");
