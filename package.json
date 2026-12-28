@@ -21,7 +21,7 @@
     "dev": "vite",
     "start": "vite",
     "generate:sitemap": "node scripts/generate-sitemap.js",
-    "build": "vite build",
+    "build": "node scripts/generate-sitemap.js && vite build",
     "preview": "vite preview"
   },
   "eslintConfig": {
